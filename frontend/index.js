@@ -1,5 +1,6 @@
 const users = [
     {
+        
         name: "John Doe",
         image: "john.png",
         gender: "Male"
@@ -10,6 +11,7 @@ const users = [
         image: "jane.png",
         gender: "Female"
     }
+    
 ];
 
 var curid = 0;
